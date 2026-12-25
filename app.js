@@ -1,1 +1,1 @@
-console.log("Hello, World!");
+console.log('Hello, World!' + ' 45');//u can use + to bundle up strings together( + )
